@@ -1,5 +1,12 @@
 # Update Log
 
+## 2026-12-19 (v1.1.0, upstream sync)
+- **Merged `upstream/main`** (flybirdxx) after a security review of the diff (no new network/IO/deserialization code, no dependency changes).
+  - XPU long-audio training: long-clip and gradient-checkpointing warnings, codec tokenizer parked on CPU after encoding, 8-bit optimizer now raises a clear error instead of silently falling back (`train.py`).
+  - Mimi encoder fix for transformers >= 5.21 (`modeling_qwen3_tts_tokenizer_v2.py`).
+  - Version bumped to 1.1.0.
+- Skipped upstream bot branch `symphony/issue-104-*` (import-diagnostic rewrite, unmerged upstream).
+
 ## 2026-04-12 (v1.0.7)
 - **Removed `QwenTTSConfigNode`**: The global pause control node has been removed due to negative impact on audio quality.
   - Splitting text at punctuation and generating each segment independently caused **voice inconsistency** (different timbres within a single utterance), especially severe for `VoiceDesignNode`.

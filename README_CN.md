@@ -16,15 +16,15 @@
 
 ## 📋 更新日志
 
-- **2026-04-12 (v1.0.7)**: 移除 `QwenTTSConfigNode`（因分段生成导致音色不一致）；修复 MPS 精度 bug 和 CustomVoice 通道不匹配问题；代码清理 ([update.md](doc/update.md))
-- **2026-02-04**: 添加 `extra_model_paths.yaml` 支持 ([update.md](doc/update.md))
-- **2026-01-29**: 功能更新：支持加载自定义微调模型和 Speaker ([update.md](doc/update.md))
+- **2026-04-12 (v1.0.7)**: 移除 `QwenTTSConfigNode`（因分段生成导致音色不一致）；修复 MPS 精度 bug 和 CustomVoice 通道不匹配问题；代码清理 ([fork-history.md](doc/fork-history.md))
+- **2026-02-04**: 添加 `extra_model_paths.yaml` 支持 ([fork-history.md](doc/fork-history.md))
+- **2026-01-29**: 功能更新：支持加载自定义微调模型和 Speaker ([fork-history.md](doc/fork-history.md))
   - *注意：微调功能目前为实验性；推荐直接使用声音克隆以获得最佳效果。*
-- **2026-01-27**：功能优化：精简 LoadSpeaker UI，修复 PyTorch 兼容性 ([update.md](doc/update.md))
-- **2026-01-26**：功能更新：新增声音持久化系统 (SaveVoice / LoadSpeaker) ([update.md](doc/update.md))
-- **2026-01-24**：添加注意力机制选择和模型内存管理功能 ([update.md](doc/update.md))
-- **2026-01-24**：为所有 TTS 节点添加生成参数 (top_p, top_k, temperature, repetition_penalty) ([update.md](doc/update.md))
-- **2026-01-23**：依赖兼容性与 Mac (MPS) 支持，新增节点：VoiceClonePromptNode, DialogueInferenceNode ([update.md](doc/update.md))
+- **2026-01-27**：功能优化：精简 LoadSpeaker UI，修复 PyTorch 兼容性 ([fork-history.md](doc/fork-history.md))
+- **2026-01-26**：功能更新：新增声音持久化系统 (SaveVoice / LoadSpeaker) ([fork-history.md](doc/fork-history.md))
+- **2026-01-24**：添加注意力机制选择和模型内存管理功能 ([fork-history.md](doc/fork-history.md))
+- **2026-01-24**：为所有 TTS 节点添加生成参数 (top_p, top_k, temperature, repetition_penalty) ([fork-history.md](doc/fork-history.md))
+- **2026-01-23**：依赖兼容性与 Mac (MPS) 支持，新增节点：VoiceClonePromptNode, DialogueInferenceNode ([fork-history.md](doc/fork-history.md))
 
 ## 在线工作流 (Online Workflows)
 
